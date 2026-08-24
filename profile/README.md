@@ -21,6 +21,26 @@ Docling은 표와 캡션을 정확히 인식하고 연결까지 하지만, 청�
 
 Evidence Chunker는 Docling 위에서 표·캡션·설명 단락을 하나의 검색 단위(Evidence Unit)로 묶어, 청킹 단계에서 재분리되는 문제를 해결합니다.
 
+```mermaid
+flowchart LR
+    PDF([PDF]) --> Docling[Docling]
+    Docling --> Parser[Parser]
+    Parser --> Chunker["EvidenceChunker"]
+    Chunker --> Split[Split]
+    Split --> Export[Export]
+    Export --> RAG([RAG])
+
+    %% GitHub 호환용 Nord Deep 스타일 지정
+    style PDF fill:#EBCB8B,stroke:#D08770,stroke-width:1.5px,color:#2E3440
+    style Docling fill:#E5E9F0,stroke:#8FBCBB,stroke-width:1.5px,color:#3B4252
+    style Parser fill:#D8DEE9,stroke:#4C566A,stroke-width:1.5px,color:#2E3440
+    style Chunker fill:#88C0D0,stroke:#5E81AC,stroke-width:2.5px,color:#2E3440
+    style Split fill:#A3BE8C,stroke:#4C566A,stroke-width:1.5px,color:#2E3440
+    style Export fill:#B48EAD,stroke:#4C566A,stroke-width:1.5px,color:#2E3440
+    style RAG fill:#EBCB8B,stroke:#D08770,stroke-width:1.5px,color:#2E3440
+
+```
+
 ## 결과
 
 90개 PDF, 2,725문항 기준(baseline: Docling `HybridChunker` 단독)
@@ -35,6 +55,7 @@ Evidence Chunker는 Docling 위에서 표·캡션·설명 단락을 하나의 �
 | repository | 비고 |
 | --- | --- |
 | [Evidence-Chunker](https://github.com/EvidenceChunker/Evidence-Chunker) | 메인 라이브러리 (`pip install evidence-chunker`) |
+| [demo-repository](https://github.com/EvidenceChunker/demo-repository) | 시연영상용 코드 |
 
 ## 문서
 
