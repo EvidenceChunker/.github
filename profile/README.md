@@ -69,6 +69,7 @@ Docling HybridChunker는, 표 숫자와 설명 단락이 함께 있어야 풀리
 
 Evidence Chunker는 같은 536문항에서 baseline 대비 정답을 188개까지 끌어올린다(EM 35.1%, +34.2pp). 자세한 유형별·대조군 수치는 [Benchmark](https://github.com/EvidenceChunker/Evidence-Chunker/wiki/Benchmark) 참고.
 
+---
 
 ## 결과
 
@@ -79,18 +80,16 @@ Evidence Chunker는 같은 536문항에서 baseline 대비 정답을 188개까�
 | Recall | 0.574 | 0.625 | +5.1pp |
 | EM | 0.314 | 0.569 | +25.5pp |
 
-## 저장소
+---
+
+## 저장소 및 문서
 
 | repository | 비고 |
 | --- | --- |
 | [Evidence-Chunker](https://github.com/EvidenceChunker/Evidence-Chunker) | 메인 라이브러리 (`pip install evidence-chunker`) |
-| [demo-repository](https://github.com/EvidenceChunker/demo-repository) | 시연영상용 코드 |
+| [Wiki](https://github.com/EvidenceChunker/Evidence-Chunker/wiki) | 위키 |
 
-## 문서
-
-- [README](https://github.com/EvidenceChunker/Evidence-Chunker#readme)
-- [Wiki](https://github.com/EvidenceChunker/Evidence-Chunker/wiki)
-- [Benchmark](https://github.com/EvidenceChunker/Evidence-Chunker/wiki/Benchmark)
+---
 
 ## 라이선스
 
